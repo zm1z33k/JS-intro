@@ -1,0 +1,3 @@
+done - definovani požadavku 50 lidí mimo funkci (znovu pouzitelnost) (prepsano v komponente)
+done - komponenta je pouze analýza požadavku, psat pouze strukturovaný jazyk
+done - datum narození brát z UnixTime, nedefinovat časový parametry jednotlivě

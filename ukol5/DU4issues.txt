@@ -1,0 +1,4 @@
+abandoned - parametr averageWomanWorkload nefunguje
+done - dateOfBirth je udajně nefunkční
+done - komplet přepsat komponentu podle kódu (pouze u DU3)
+done - nepoužívat global dtoIn proměnnou do funkce
